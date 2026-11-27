@@ -1,0 +1,8 @@
+- [Home](Home)
+- [Installation](Installation)
+- [Keyboard shortcuts](Keyboard-shortcuts)
+- [Workspace](Workspace)
+- [Terminal output and activity](Terminal-output)
+- [Remote hosts](Remote-hosts)
+- [Automation](Automation)
+- [Development and releases](Development-and-releases)
